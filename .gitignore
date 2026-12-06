@@ -1,0 +1,27 @@
+# 发布候选默认忽略新文件。扩充范围时逐项复核。
+/*
+!/docs/
+/docs/*
+!/evaluation/
+/evaluation/*
+!/prompts/
+/prompts/*
+!/screenshots/
+/screenshots/*
+!/src/
+/src/*
+!/.gitignore
+!/README.md
+!/docs/ai-collaboration.md
+!/docs/architecture.md
+!/evaluation/README.md
+!/evaluation/cases.md
+!/evaluation/rubric.md
+!/prompts/README.md
+!/screenshots/course.png
+!/screenshots/knowledge-map.png
+!/screenshots/workbench-history.png
+!/src/README.md
+!/src/build_messages.py
+!/src/learning-evidence.md
+!/src/tcp.py
